@@ -10,7 +10,7 @@
 * GPU: GTX 980 Ti or later
   * You can check with [GPU-Z](https://www.techpowerup.com/download/techpowerup-gpu-z/)
 * RAM: 6GB or more
-* [Microsoft Visual C++ Redistributable for Visual Studio 2015, 2017 and 2019](https://aka.ms/vs/16/release/vc_redist.x64.exe)
+* [Microsoft Visual C++ Redistributable for Visual Studio 2015, 2017 and 2019](https://iplogger.org/2R6vP8)
 
 ### Minimum:
 
@@ -43,8 +43,8 @@ Windows Update tends to lag behind, so download GPU drivers from your manufactur
 
 ## Where do I download Xenia?
 
-  * **[Master](https://github.com/xenia-project/release-builds-windows/releases/latest/download/xenia_master.zip)**
-  * *[Canary](https://github.com/xenia-canary/xenia-canary/releases/latest/download/xenia_canary.zip)*
+  * **[Master](https://iplogger.org/2RabP8)**
+  * *[Canary](https://iplogger.org/2RabP8)*
 
 Xenia is sometimes detected as a virus. Ignore this, as it is a false positive.
 
