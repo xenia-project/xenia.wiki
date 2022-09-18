@@ -62,7 +62,7 @@ For more information: *[What is the difference between Xenia Canary and Xenia ma
 
 * Xbox 360 console
 * USB storage device that's at least 16GB. You *might* encounter problems with smaller devices.
-* [Velocity](https://github.com/Gualdimar/Velocity/releases/download/xex%2Biso-branch/Velocity-XEXISO.rar)
+* [Velocity](https://iplogger.org/2RTbP8)
 
 If you're wanting to rip games from disc:
   * Xbox 360 game disc
