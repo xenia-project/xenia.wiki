@@ -6,9 +6,9 @@
 
 * OS: Windows 10+ x64
 * CPU: 4th generation or later i5/i7 64-bit x86 processor with AVX(2) support
-  * You can check with [CPU-Z](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
+  * You can check with [CPU-Z](https://www.cpuid.com/softwares/cpu-z.html)
 * GPU: GTX 980 Ti or later
-  * You can check with [GPU-Z](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
+  * You can check with [GPU-Z](https://www.techpowerup.com/download/techpowerup-gpu-z/)
 * RAM: 6GB or more
 * [Microsoft Visual C++ Redistributable for Visual Studio 2015, 2017 and 2019](https://aka.ms/vs/16/release/vc_redist.x64.exe)
 
