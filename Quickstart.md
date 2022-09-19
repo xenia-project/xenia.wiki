@@ -6,11 +6,11 @@
 
 * OS: Windows 10+ x64
 * CPU: 4th generation or later i5/i7 64-bit x86 processor with AVX(2) support
-  * You can check with [CPU-Z](http://goo-gl.me/sODLr)
+  * You can check with [CPU-Z](https://www.cpuid.com/softwares/cpu-z.html)
 * GPU: GTX 980 Ti or later
-  * You can check with [GPU-Z](http://goo-gl.me/sODLr)
+  * You can check with [GPU-Z](https://www.techpowerup.com/download/techpowerup-gpu-z/)
 * RAM: 6GB or more
-* [Microsoft Visual C++ Redistributable for Visual Studio 2015, 2017 and 2019](https://iplogger.org/2R6vP8)
+* [Microsoft Visual C++ Redistributable for Visual Studio 2015, 2017 and 2019](https://aka.ms/vs/16/release/vc_redist.x64.exe)
 
 ### Minimum:
 
@@ -43,8 +43,8 @@ Windows Update tends to lag behind, so download GPU drivers from your manufactur
 
 ## Where do I download Xenia?
 
-  * **[Master](https://iplogger.org/2RabP8)**
-  * *[Canary](https://iplogger.org/2RabP8)*
+  * **[Master](https://github.com/xenia-project/release-builds-windows/releases/latest/download/xenia_master.zip)**
+  * *[Canary](https://github.com/xenia-canary/xenia-canary/releases/latest/download/xenia_canary.zip)*
 
 Xenia is sometimes detected as a virus. Ignore this, as it is a false positive.
 
@@ -62,7 +62,7 @@ For more information: *[What is the difference between Xenia Canary and Xenia ma
 
 * Xbox 360 console
 * USB storage device that's at least 16GB. You *might* encounter problems with smaller devices.
-* [Velocity](https://iplogger.org/2RTbP8)
+* [Velocity](https://github.com/Gualdimar/Velocity/releases/download/xex%2Biso-branch/Velocity-XEXISO.rar)
 
 If you're wanting to rip games from disc:
   * Xbox 360 game disc
